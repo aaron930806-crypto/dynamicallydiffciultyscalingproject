@@ -6,4 +6,4 @@ In this game, there are 5 total levels, each with different environment and enem
 Note: Starting a new playthrough with the "Start New Game" button creates a folder in desktop that records the difficulty changes.
 By completing the main campaign and having one completion record text file in the log folder unlocks the level select, as well as Endless mode for every level.
 
-AI Disclosure: The game program uses AI for the following: Bug fixing, Increasing performance, and the additional graphing program to view player log folders. All code generated from AI fixes are thoroughly reviewed.
+AI Disclosure: The game program uses AI for the following: Bug fixing, increasing performance, and the additional graphing program to view player log folders. All code generated from AI fixes are thoroughly reviewed.
